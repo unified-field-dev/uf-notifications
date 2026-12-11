@@ -167,4 +167,3 @@ photon-macros = { git = "https://github.com/unified-field-dev/photon", branch = 
 uf-quark = { git = "https://github.com/unified-field-dev/quark", branch = "main" }
 orbital-paging = { git = "https://github.com/unified-field-dev/orbital", branch = "main" }
 orbital-data = { git = "https://github.com/unified-field-dev/orbital", branch = "main" }
-
